@@ -59,6 +59,6 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\ModoJuego.ps1 -Sm
 
 La interfaz está en `ModoJuego.ps1`, los perfiles y operaciones de cierre/restauración en `Core.ps1`, y las listas permitidas en `Seguridad.ps1`. Para ampliar la lista, identifica primero el ejecutable y su ruta, evita agregar servicios y añade pruebas de protección.
 
-## Mantenimiento
+## Créditos
 
-Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
+Desarrollado por [Yelsoft Media Studios](https://github.com/yelsoft-media).
