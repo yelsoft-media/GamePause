@@ -1,8 +1,10 @@
 # GamePause
 
+**Preparación de una sesión de juego en Windows.**
+
 Modo juego para Windows con interfaz sencilla en PowerShell. Permite cerrar aplicaciones opcionales antes de jugar, manteniendo Steam y Discord fuera de la lista de cierre.
 
-## Uso
+## Inicio rápido
 
 1. Descarga el repositorio con **Code > Download ZIP** y extrae los archivos.
 2. Abre **Modo juego.cmd**.
@@ -12,7 +14,7 @@ Modo juego para Windows con interfaz sencilla en PowerShell. Permite cerrar apli
 
 Requiere Windows 10/11 y Windows PowerShell 5.1 con interfaz de escritorio. No necesita instalaciones adicionales ni ejecutarse como administrador. El lanzador usa `ExecutionPolicy Bypass` solo para esa ejecución; no cambia la configuración persistente de PowerShell.
 
-## Aplicaciones admitidas
+## Aplicaciones compatibles
 
 WhatsApp, Enlace Móvil, Battle.net, Epic Games, EA, NVIDIA Overlay, Game Bar, sus widgets, Widgets de Windows, notificaciones Wondershare, sincronizador Adobe Acrobat, Chrome y Codex/ChatGPT. La lista muestra también aplicaciones no abiertas para poder configurar perfiles. Solo se opera sobre procesos detectados con nombre y ruta compatibles, dentro de la sesión actual.
 
@@ -44,7 +46,7 @@ Chrome, Codex y lanzadores externos siempre usan cierre normal. Guarda tu trabaj
 
 La interfaz se probó en Windows 11. La compatibilidad declarada con Windows 10 no se verificó en un equipo separado. Las pruebas de protección no finalizan aplicaciones reales.
 
-## Comprobar sin cerrar aplicaciones
+## Verificación sin cerrar aplicaciones
 
 ```powershell
 powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\ModoJuego.ps1 -PreviewOnly
@@ -56,3 +58,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\ModoJuego.ps1 -Sm
 ## Desarrollo
 
 La interfaz está en `ModoJuego.ps1`, los perfiles y operaciones de cierre/restauración en `Core.ps1`, y las listas permitidas en `Seguridad.ps1`. Para ampliar la lista, identifica primero el ejecutable y su ruta, evita agregar servicios y añade pruebas de protección.
+
+## Mantenimiento
+
+Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
